@@ -1,0 +1,29 @@
+### Quelles sont les conditions d'application du zéro virtuel ?
+- AOP idéal ayant un gain infini
+- AOP **hors** saturation
+
+Sous ces conditions, le principe du zéro virtuel nous permet de dire que la différence de potentiel entre les deux entrées de l'AOP est nullle, c'est-à-dire `V+ = V-`.
+
+***
+### Comment résoudre un circuit en saturation ?
+L'AOP est en saturation lorsque la tension à sa sortie atteint la tension d'alimentation.
+Dès lors, cette tension de sortie *sature* sur l'alimentation et reste bloqué à cette tension.
+On peut alors remplacer la sortie de l'AOP par une source de tension continue d'amplitude égale à la tension de saturation.
+
+Attention, bien que le principe du zéro virtuel n'est plus d'application, l'AOP n'en reste pas moins idéal. On considère donc toujours qu'il a une résistance d'entrée infinie.
+
+***
+
+### Où se trouvent les mailles de tension dans un montage à AOP ?
+Dans un montage inverseur ou non-inverseur de base, on peut identifier trois mailles dont deux sont linéairement indépendantes.
+
+-> Figure de montage avec mailles en évidence.
+
+Attention, on ne peut pas établir de maille *traversant* l'AOP de son entrée vers sa sortie.
+
+***
+
+### Où part le courant circulant dans la boucle de rétroaction ?
+Bien que le courant ne peut entrer dans les *entrées* de l'AOP idéal à cause de sa résistance d'entrée infinie, il peut tout à fait circuler dans sa *sortie*.
+
+-> Schéma illustrant la circulation du courant dans la sortie de l'AOP.
