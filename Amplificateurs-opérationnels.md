@@ -17,7 +17,8 @@ Attention, bien que le principe du zéro virtuel n'est plus d'application, l'AOP
 ### Où se trouvent les mailles de tension dans un montage à AOP ?
 Dans un montage inverseur ou non-inverseur de base, on peut identifier trois mailles dont deux sont linéairement indépendantes.
 
--> Figure de montage avec mailles en évidence.
+![AOP-mailles](https://raw.githubusercontent.com/wiki/BEAMS-EE/ELECH301/AOP-mailles.png)
+
 
 Attention, on ne peut pas établir de maille *traversant* l'AOP de son entrée vers sa sortie.
 
@@ -26,4 +27,4 @@ Attention, on ne peut pas établir de maille *traversant* l'AOP de son entrée v
 ### Où part le courant circulant dans la boucle de rétroaction ?
 Bien que le courant ne peut entrer dans les *entrées* de l'AOP idéal à cause de sa résistance d'entrée infinie, il peut tout à fait circuler dans sa *sortie*.
 
--> Schéma illustrant la circulation du courant dans la sortie de l'AOP.
+![AOP-courant-retroaction](https://raw.githubusercontent.com/wiki/BEAMS-EE/ELECH301/AOP-courant-retroaction.png)
