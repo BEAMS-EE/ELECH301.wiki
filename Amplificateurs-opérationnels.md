@@ -39,3 +39,14 @@ Pour déterminer l'impédance d'entrée d'un montage électrique, on connecte à
 Pour un montage inverseur, on trouve `Zin = R1` et pour un montage non-inverseur `Zin = circuit ouvert` (c'est-à-dire l'impédance d'entrée de l'AOP idéal lui-même).
 
 ![AOP-zin](https://raw.githubusercontent.com/wiki/BEAMS-EE/ELECH301/AOP-zin.png)
+
+***
+
+### Comment déterminer le nombre d'étages amplificateurs nécessaires dans un montage ?
+1. Déterminer le **gain maximum** d'un étage.
+Étant donné un produit gain-bande-passante `GBP` et une bande passante `BP`, le gain maximum sera `GBP/BP = g`.
+
+2. Déterminer le **nombre d'étages** nécessaires.
+Puisqu'on multiplie les gains des étages successifs, `n` étages ayant un gain `g` donneront un gain total `G = g^n`.
+On peut dès lors retrouver ce nombre d'étage ainsi : `n = log_g(G)`, qu'on arrondira à l'entier supérieur.
+
