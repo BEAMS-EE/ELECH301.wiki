@@ -1,3 +1,4 @@
 * Questions théoriques
   * [Filtres et analyse fréquentielle](https://github.com/BEAMS-EE/ELECH301/wiki/Filtres-et-analyse-fr%C3%A9quentielle)
   * [Amplificateurs opérationnels](https://github.com/BEAMS-EE/ELECH301/wiki/Amplificateurs-op%C3%A9rationnels)
+  * [Diodes](https://github.com/BEAMS-EE/ELECH301/wiki/Diodes)
