@@ -30,3 +30,12 @@ Attention, on ne peut pas établir de maille *traversant* l'AOP de son entrée v
 Bien que le courant ne peut entrer dans les *entrées* de l'AOP idéal à cause de sa résistance d'entrée infinie, il peut tout à fait circuler dans sa *sortie*.
 
 ![AOP-courant-retroaction](https://raw.githubusercontent.com/wiki/BEAMS-EE/ELECH301/AOP-courant-retroaction.png)
+
+***
+
+### Quelle est l'impédance d'entrée d'un montage à AOP ?
+Pour déterminer l'impédance d'entrée d'un montage électrique, on connecte à son entrée une source de tension virtuelle d'amplitude `Vx` débitant un courant `ix`. L'impédance d'entrée est alors donnée par le rapport `Vx/ix`.
+
+Pour un montage inverseur, on trouve `Zin = R1` et pour un montage non-inverseur `Zin = circuit ouvert` (c'est-à-dire l'impédance d'entrée de l'AOP idéal lui-même).
+
+![AOP-zin](https://raw.githubusercontent.com/wiki/BEAMS-EE/ELECH301/AOP-zin.png)
