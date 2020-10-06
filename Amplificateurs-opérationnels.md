@@ -12,6 +12,8 @@ On peut alors remplacer la sortie de l'AOP par une source de tension continue d'
 
 Attention, bien que le principe du zéro virtuel n'est plus d'application, l'AOP n'en reste pas moins idéal. On considère donc toujours qu'il a une résistance d'entrée infinie.
 
+![AOP-saturation](https://raw.githubusercontent.com/wiki/BEAMS-EE/ELECH301/AOP-saturation.png)
+
 ***
 
 ### Où se trouvent les mailles de tension dans un montage à AOP ?
