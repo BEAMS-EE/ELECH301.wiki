@@ -50,3 +50,10 @@ Pour un montage inverseur, on trouve `Zin = R1` et pour un montage non-inverseur
 Puisqu'on multiplie les gains des étages successifs, `n` étages ayant un gain `g` donneront un gain total `G = g^n`.
 On peut dès lors retrouver ce nombre d'étage ainsi : `n = log_g(G)`, qu'on arrondira à l'entier supérieur.
 
+***
+
+### Tension de décalage en entrée ou en sortie ?
+La **tension de décalage en entrée** d'un AOP est la tension `e0` connectée à l'entrée `+` de l'AOP représentant une imperfection.
+
+La **tension de décalage en sortie** est la tension de sortie d'un montage en fonction de ses imperfections `e0`, `I+` et `I-`.
+
