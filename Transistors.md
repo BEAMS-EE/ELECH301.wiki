@@ -10,3 +10,8 @@ Les deux caractéristiques (de transfert et de sortie) interagissent en partagea
 Pour le montage à source commune étudié, `Vin = VGS` et `Vout = VDS`.
 
 ![MOS-vin-vout](https://raw.githubusercontent.com/wiki/BEAMS-EE/ELECH301/MOS-vin-vout.gif)
+
+### Caractéristique de transfert et transconductance
+Théoriquement, la relation ID(VGS) est quadratique. La transconductance étant la dérivée première de cette relation, gm(VGS) devrait être une droite.
+
+Celle relation n'étant qu'idéale, on n'a pas exactement une droite dans les différentes fiches techniques que l'ont peut rencontrer.
