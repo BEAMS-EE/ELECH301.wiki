@@ -15,3 +15,10 @@ Pour le montage à source commune étudié, `Vin = VGS` et `Vout = VDS`.
 Théoriquement, la relation ID(VGS) est quadratique. La transconductance étant la dérivée première de cette relation, gm(VGS) devrait être une droite.
 
 Celle relation n'étant qu'idéale, on n'a pas exactement une droite dans les différentes fiches techniques que l'ont peut rencontrer.
+
+### Qu'est-ce qu'un montage à source commune ?
+On parle de montage à x commun.e quand cette patte n'est ni l'entrée, ni la sortie.
+
+Pour un montage à source commune, la grille est l'entrée et le drain la sortie, laissant la source « commune » aux deux.
+
+Les deux autres combinaisons existent aussi : drain commun (entrée sur la grille et sortie sur la source) et grille commune (entrée sur la source et sortie sur le drain).
