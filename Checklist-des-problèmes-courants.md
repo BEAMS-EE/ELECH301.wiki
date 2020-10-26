@@ -1,2 +1,3 @@
 - [ ] Vérifier les échelles des signaux
 - [ ] Vérifier que la case « Signal On » est cochée dans les options du générateur
+- [ ] Vérifier que les bonnes valeurs de composants sont utilisés
