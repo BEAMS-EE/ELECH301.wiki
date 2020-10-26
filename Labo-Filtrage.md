@@ -6,3 +6,6 @@ Ce phénomène est dû au fait que la tension Vin mesurée est prise aux bornes 
 La véritable tension Vin envoyé dans le circuit se retrouve donc aux borne de la résistance interne du générateur RG.
 
 Lorsque vous mesurez la hauteur du pic de résonance (le facteur de qualité Q), il faut donc toujours considérer que Vin = 1 V (la tension que vous avez imposée au générateur), il ne faut pas faire le rapport entre Vout et Vin mesuré.
+
+
+![Filtrage-res-vin](https://raw.githubusercontent.com/wiki/BEAMS-EE/ELECH301/Labo-filtrage_vin_res.png)
