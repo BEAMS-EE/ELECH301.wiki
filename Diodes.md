@@ -27,3 +27,21 @@ Ce sera sans doute le cas lorsqu'une source de tension positive est connectée �
 #### Diode polarisée négativement
 Une diode *idéale* polarisée négativement est probablement bloquante.
 Ce sera sans doute le cas lorsqu'une source de tension négative est connectée à son anode.
+
+***
+
+## Redresseur double alternance
+Le comportement du pont redresseur est différent en fonction du signe de Vin.
+
+Lorsque Vin > 0, les diodes en bleu sont passantes et la charge est parcourue par un courant positif, entraînant une tension positive en sortie.
+
+Lorsque Vin < 0, les diodes en vert sont passantes et la charge est à nouveau parcourue par un courant **positif**, entraînant à nouveau un tension positive en sortie, malgré la tension négative en entrée.
+
+
+![Redresseur-double-alternance](https://raw.githubusercontent.com/wiki/BEAMS-EE/ELECH301/Diodes_double_alternance.png)
+
+On peut se poser la question de quelle diode est passante lorsque Vin > 0.
+Le courant sortant de la charge voit en effet deux anodes dans lesquelles il pourrait circuler.
+Cependant, la diode en bas à gauche est déjà polarisée négativement : sa cathode est à la tension de Vin tandis que son anode est à Vin - Vout (chute de potentiel dans la charge), c'est-à-dire VD < 0. Elle est donc bloquante et le courant s'engage dans la diode en bas à droite qui n'est pas encore polarisée.
+
+On peut suivre le même raisonnement lorsque Vin < 0, mais les rôles des diodes sont inversés.
