@@ -9,3 +9,7 @@ Lorsque vous mesurez la hauteur du pic de résonance (le facteur de qualité Q),
 
 
 ![Filtrage-res-vin](https://raw.githubusercontent.com/wiki/BEAMS-EE/ELECH301/Labo-filtrage_vin_res.png)
+
+***
+
+## Pourquoi la résistance semble-t-elle influer sur la fréquence de résonance du circuit RLC série ?
