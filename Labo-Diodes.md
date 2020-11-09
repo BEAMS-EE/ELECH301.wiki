@@ -1,0 +1,3 @@
+## Je mesure une tension de seuil de 0.5 V alors que la fiche technique m'indique 1.1 V
+Il faut faire attention aux conditions de test de cette valeur indicative. Nous parlons ici de la diode GP15A dont la tension de seuil renseignée est 1.1 V. Cependant, cette valeur est valable lorsqu'elle est traversée par un courant de 1.5 A.
+Si on travaille avec 10 kohms et une tension d'alimentation de 5 V, le courant sera très faible et donc la tension aux borne de la diode plus faible aussi.
