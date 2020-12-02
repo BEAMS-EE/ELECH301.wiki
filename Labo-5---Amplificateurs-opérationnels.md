@@ -1,0 +1,2 @@
+## En utilisant le TLV741, j'ai une tension continue qui s'ajoute à mon signal, est-ce normal ?
+Ce n'est pas idéal, mais c'est probablement dû à l'asymétrie des alimentations. Si la tension de -5V est générée à l'aide du ADM660, il est possible qu'elle n'ait pas exactement la même amplitude que le +5 V.
