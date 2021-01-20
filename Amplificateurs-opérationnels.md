@@ -57,3 +57,11 @@ La **tension de décalage en entrée** d'un AOP est la tension `e0` connectée �
 
 La **tension de décalage en sortie** est la tension de sortie d'un montage en fonction de ses imperfections `e0`, `I+` et `I-`.
 
+***
+
+### Comment déterminer la bande-passante de mon montage ?
+Lorsqu'on vous indique un intervalle de fréquence pour la tension à amplifier, **vous devez toujours considérer que la bande-passante de l'AOP est la fréquence maximale de la source**.
+
+Par exemple, si vous avez une fréquence du signal d'entrée compris entre 50 kHz et 80 kHz, la bande-passante de l'AOP sera de **80 kHz** et non 30 kHz.
+
+On garde la fréquence maximale parce que votre AOP doit être capable d'amplifier avec un gain garanti *jusqu'à* 80 kHz, peu lui importe que vous ne vouliez pas amplifier des fréquences inférieures à 50 kHz.
