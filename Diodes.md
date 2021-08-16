@@ -45,3 +45,17 @@ Le courant sortant de la charge voit en effet deux anodes dans lesquelles il pou
 Cependant, la diode en bas à gauche est déjà polarisée négativement : sa cathode est à la tension de Vin tandis que son anode est à Vin - Vout (chute de potentiel dans la charge), c'est-à-dire VD < 0. Elle est donc bloquante et le courant s'engage dans la diode en bas à droite qui n'est pas encore polarisée.
 
 On peut suivre le même raisonnement lorsque Vin < 0, mais les rôles des diodes sont inversés.
+
+***
+
+## Quelle est la différence entre une diode Zener et une diode normale ? Pourquoi la première peut être utilisée en avalanche alors que la seconde serait détruite ?
+
+Tout comme dans le cas d'une polarisation directe de la diode, le plus important est de **limiter le courant** circulant dans cette dernière.
+Si vous faites attention à son utilisation, une diode Zener est utilisée *à l'envers*, de sorte que la résistance en série forme une droite de charge ayant une intersection avec le troisième quadrant de la caractéristique de la diode, celui où tension et courant sont négatifs.
+
+Dès lors, **qu'est-ce qui nous empêche d'utiliser une diode normale à la place d'une diode Zener ?**
+1. Une diode Zener est fabriquée de sorte que la tension d'avalanche ne varie pas en fonction du courant la traversant.
+De plus, **cette tension d'avalanche est maîtrisée et contrôlée**, de sorte qu'on puisse précisément compter sur sa valeur pour dimensionner un montage.
+2. Une diode normale en avalanche est plus difficile à en sortir. Dans son cas, cette zone forme une **hystérèse** : une fois qu'on a dépassé la tension d'avalanche, même si on repasse sous son seuil, du courant continuera de circuler dans la diode tant que la tension n'est pas passée sous un nouveau seuil plus faible.
+3. Le **coefficient de température** d'une diode normale est négatif, ce qui signifie que sa tension (différence de potentiel) diminue si sa température augmente (relation de Shockley). Ainsi, une diode entrant dans sa zone d'avalanche va voir son courant augmenter brusquement, ce qui augmente sa température, diminue sa tension, renforce sa position dans sa zone d'avalanche, qui augmente son courant, etc.
+Cependant, une diode Zener a certes un coefficient de température négatif normalement, mais positif dans sa zone d'avalanche. Ce fait signifie qu'en avalanche (son utilisation normale), si la température de la diode Zener augmente, sa tension diminue, ce qui augmente sa tension, la poussant à sortir de sa zone d'avalanche, préservant la diode de la destruction si cette température n'est pas maîtrisée. Heureusement, étant donné que le courant circulant dans la diode Zener est limité, la température l'est aussi.
