@@ -10,7 +10,7 @@ Pour rappel, une fois la bonne combinaison d'hypothèses trouvée, il n'est pas 
 
 Nous vous présentons ici quelques indicateurs pouvant vous aider.
 
-#### Deux diodes en séries
+#### Deux diodes en série
 Si deux diodes *idéales* sont en série et dans le même sens, elles sont probablement dans le même état.
 
 Si deux diodes *idéales* sont en série et dans des sens opposés, elles sont probablement dans des états opposés.
