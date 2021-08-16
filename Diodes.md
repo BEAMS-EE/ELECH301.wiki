@@ -48,7 +48,8 @@ On peut suivre le même raisonnement lorsque Vin < 0, mais les rôles des diodes
 
 ***
 
-## Quelle est la différence entre une diode Zener et une diode normale ? Pourquoi la première peut être utilisée en avalanche alors que la seconde serait détruite ?
+## Quelle est la différence entre une diode Zener et une diode normale ? 
+**Pourquoi la première peut être utilisée en avalanche alors que la seconde serait détruite ?**
 
 Tout comme dans le cas d'une polarisation directe de la diode, le plus important est de **limiter le courant** circulant dans cette dernière.
 Si vous faites attention à son utilisation, une diode Zener est utilisée *à l'envers*, de sorte que la résistance en série forme une droite de charge ayant une intersection avec le troisième quadrant de la caractéristique de la diode, celui où tension et courant sont négatifs.
