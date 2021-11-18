@@ -13,3 +13,8 @@ Vous pouvez créer un canal mathématique (Tools > Math Channels) et ajouter la 
 ***
 
 ## Que se passe-t-il si on branche un condensateur polarisé à l'envers ?
+Un condensateur « polarisé » est avant tout un condensateur électrolytique. Il se différencie des autres par sa fabrication permettant d'atteindre des valeurs de capacité très élevées dans un volume restreint. Cependant, cet avantage s'obtient au prix d'une polarisation des deux électrodes.
+
+Si on applique une tension négative aux bornes d'un condensateur électrolytique polarisé, on risque de dégrader le diélectrique séparant les deux électrodes, pouvant aller jusqu'à créer un court-circuit, *claquant* le condensateur.
+Un condensateur qui a claqué sera traversé par un courant bien plus important que prévu, verra sa température augmenter drastiquement et pourrait dégager des gaz provoquant son *explosion*.
+Afin de contrôler cette explosion, le sommet du corps du condensateur est généralement rainuré pour forcer la rupture à cet endroit.
