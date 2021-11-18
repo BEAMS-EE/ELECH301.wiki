@@ -9,3 +9,7 @@ Vous pouvez créer un canal mathématique (Tools > Math Channels) et ajouter la 
 ```acos(integral(A*B)/(sqrt(integral(A*A))*sqrt(integral(B*B))))/Pi*180```
 
 [Source : Forum Picotech](https://www.picotech.com/support/topic10569.html)
+
+***
+
+## Que se passe-t-il si on branche un condensateur polarisé à l'envers ?
