@@ -1,3 +1,5 @@
 - [ ] Vérifier les échelles des signaux
 - [ ] Vérifier que la case « Signal On » est cochée dans les options du générateur
 - [ ] Vérifier que les bonnes valeurs de composants sont utilisés
+- [ ] Bien brancher toutes les masses des sondes au même nœud pour ne rien court-circuiter
+- [ ] Ne pas zoomer pour le signal, plutôt régler les échelles correctement
