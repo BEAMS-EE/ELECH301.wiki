@@ -18,3 +18,16 @@ Un condensateur « polarisé » est avant tout un condensateur électrolytique. 
 Si on applique une tension négative aux bornes d'un condensateur électrolytique polarisé, on risque de dégrader le diélectrique séparant les deux électrodes, pouvant aller jusqu'à créer un court-circuit, *claquant* le condensateur.
 Un condensateur qui a claqué sera traversé par un courant bien plus important que prévu, verra sa température augmenter drastiquement et pourrait dégager des gaz provoquant son *explosion*.
 Afin de contrôler cette explosion, le sommet du corps du condensateur est généralement rainuré pour forcer la rupture à cet endroit.
+
+***
+
+## Comment correctement régler le Picoscope pour que le signal ne bouge pas dans tous les sens.
+Le premier réflexe serait de mettre l'acquisition en pause. Ce n'est pas un bon réflexe puisqu'on ne voit plus les éventuelles changements dans le signal.
+
+La bonne méthode est de régler le mode de déclenchement pour synchroniser l'affichage.
+Tout se passe dans la barre d'outil en bas de la fenêtre :
+
+![trigger_full.png]()
+
+Par défaut, aucune (*None*) synchronisation n'est configurée. Le Picoscope récupère ses échantillons et les envoie sans se poser de question.
+
