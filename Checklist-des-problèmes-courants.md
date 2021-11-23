@@ -1,7 +1,10 @@
 ## Protoboard
-- [ ] Vérifier que les bonnes valeurs de composants sont utilisés
+- [ ] Vérifier que les bonnes valeurs de composants sont utilisées
 - [ ] Bien brancher toutes les masses des sondes au même nœud pour ne rien court-circuiter
 - [ ] Se rappeler les travées latérales (le long des lignes de couleur) sont séparée en deux au centre.
+- [ ] Vérifier qu'un fil ou patte de composant n'est pas connecté dans la mauvaise colonne.
+- [ ] Vérifier qu'un même composant n'a pas plusieurs pattes dans la même colonne (qui sont donc court-circuitées).
+- [ ] Vérifier que les composants actifs sont bien alimentés (transistor, ampli-op, portes logiques, etc.).
 
 ## Picoscope
 - [ ] Vérifier que la case « Signal On » est cochée dans les options du générateur
