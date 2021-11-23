@@ -9,4 +9,5 @@
   * [Checklist problèmes courants](https://github.com/BEAMS-EE/ELECH301/wiki/Checklist-des-probl%C3%A8mes-courants)
   * [Labo 1 - Filtrage](https://github.com/BEAMS-EE/ELECH301/wiki/Labo-Filtrage)
   * [Labo 2 - Diodes](https://github.com/BEAMS-EE/ELECH301/wiki/Labo-Diodes)
+  * [Labo 3 - Transistor](https://github.com/BEAMS-EE/ELECH301/wiki/Labo-Transistor)
   * [Labo 5 - Amplificateurs opérationnels](https://github.com/BEAMS-EE/ELECH301/wiki/Labo-5---Amplificateurs-op%C3%A9rationnels)
