@@ -35,3 +35,10 @@ La plupart du temps, le configurer sur `Auto` devrait faire l'affaire.
 Dans l'exemple suivant, le seuil de déclenchement a été réglé de sorte que le Picoscope synchronise l'affiche pour avoir le canal `A` ![canal A](https://raw.githubusercontent.com/wiki/BEAMS-EE/ELECH301/trigger_config_canal.png) avec un `flanc montant` ![flanc montant](https://raw.githubusercontent.com/wiki/BEAMS-EE/ELECH301/trigger_config_montant.png) qui passe par `100 mV` ![100 mV](https://raw.githubusercontent.com/wiki/BEAMS-EE/ELECH301/trigger_config_seuil.png), tout en ayant `50 %` ![proportion pre-trigger](https://raw.githubusercontent.com/wiki/BEAMS-EE/ELECH301/trigger_config_proportion.png) du signal se trouve *avant* le seuil de déclenchement.
 
 ![Barre d'outils configurée](https://raw.githubusercontent.com/wiki/BEAMS-EE/ELECH301/trigger_config.png)
+
+***
+
+## Le résultat de mon canal math semble être à l'envers
+
+Il est possible qu'il faille forcer la main au Picoscope, par exemple en entrant ce genre de formule dans la configuration du canal : `5+(-A)/100`.
+Remarquez le `+(-A)` au lieu de simplement `-A`.
