@@ -28,3 +28,5 @@ Lorsque `Vgs` augmente, nous montons dans le faisceau de caractéristiques de so
 Si nos entrons dans la zone ohmique, l'amplification ne sera plus linéaire.
 Toutes les caractéristiques de sortie pour un `VGS` plus élevé auront la même intersection sur la droite de charge, provoquant une saturation de la tension de sortie.
 Ceci explique la saturation à une tension proche de zéro.
+
+Ces explications sont détaillées [dans une vidéo YouTube](https://youtu.be/tXvG3Tp3CVg) réalisée pour l'occasion.
