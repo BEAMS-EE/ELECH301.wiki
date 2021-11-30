@@ -34,7 +34,7 @@ Les deux autres combinaisons existent aussi : drain commun (entrée sur la grill
 ## Je comprends rien au montage à source commune
 [Cette vidéo](https://www.youtube.com/watch?v=a-GxR1m-gj8) pourrait vous aider en faisant une analyse complète du montage à source commune classique, depuis la polarisation jusqu'au petit signal.
 
-**
+***
 
 ## À quoi servent Cin et Cout dans le montage à source commune « complet » ?
 * Cin a deux rôles :
