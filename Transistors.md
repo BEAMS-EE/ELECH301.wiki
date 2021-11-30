@@ -33,3 +33,12 @@ Les deux autres combinaisons existent aussi : drain commun (entrée sur la grill
 
 ## Je comprends rien au montage à source commune
 [Cette vidéo](https://www.youtube.com/watch?v=a-GxR1m-gj8) pourrait vous aider en faisant une analyse complète du montage à source commune classique, depuis la polarisation jusqu'au petit signal.
+
+**
+
+## À quoi servent Cin et Cout dans le montage à source commune « complet » ?
+* Cin a deux rôles :
+  1. Le condensateur bloquant le continu et le courant ne pouvant entrer dans la grille du transistor, Cin assure que le courant continu circulant dans le diviseur résistif ne circule *que* dans ce dernier.
+  2. Il forme un filtre passe-haut avec les résistances du diviseur résistif. Il bloque ainsi l'éventuelle composante *continue* dans le signal d'entrée afin qu'elle ne vienne pas perturber la polarisation de la grille savamment dimensionnée.
+
+* Cout agit à nouveau comme un filtre passe-haut (avec RD et l'éventuelle charge résistive) afin de supprimer la composante continue de Vds, permettant ainsi d'avoir un signal de sortie à moyenne nulle. C'est par exemple souhaité dans les applications audio ; une composante continue dans le signal polariserait les haut-parleurs, pouvant les endommager.
