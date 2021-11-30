@@ -16,4 +16,5 @@ C'est ici que seront rassemblées les questions fréquemment posées et leurs r�
   * [Labo 1 - Filtrage](https://github.com/BEAMS-EE/ELECH301/wiki/Labo-Filtrage)
   * [Labo 2 - Diodes](https://github.com/BEAMS-EE/ELECH301/wiki/Labo-Diodes)
   * [Labo 3 - Transistor](https://github.com/BEAMS-EE/ELECH301/wiki/Labo-Transistor)
+  * [Labo 4 - Numérique](https://github.com/BEAMS-EE/ELECH301/wiki/Labo-Num%C3%A9rique)
   * [Labo 5 - Amplificateurs opérationnels](https://github.com/BEAMS-EE/ELECH301/wiki/Labo-5---Amplificateurs-op%C3%A9rationnels)
