@@ -42,3 +42,9 @@ Dans l'exemple suivant, le seuil de déclenchement a été réglé de sorte que 
 
 Il est possible qu'il faille forcer la main au Picoscope, par exemple en entrant ce genre de formule dans la configuration du canal : `5+(-A)/100`.
 Remarquez le `+(-A)` au lieu de simplement `-A`.
+
+***
+
+## Je n'arrive pas à régler l'offset du générateur à la valeur que je veux.
+1. Il faut utiliser une `,` (virgule) comme séparateur entier/décimales.
+2. La somme de l'amplitude et de l'offset ne peut pas dépasser 2 V. Commencez donc par diminuer l'amplitude avant d'augmenter l'offset.
