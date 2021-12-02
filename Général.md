@@ -48,3 +48,9 @@ Remarquez le `+(-A)` au lieu de simplement `-A`.
 ## Je n'arrive pas à régler l'offset du générateur à la valeur que je veux.
 1. Il faut utiliser une `,` (virgule) comme séparateur entier/décimales.
 2. La somme de l'amplitude et de l'offset ne peut pas dépasser 2 V. Commencez donc par diminuer l'amplitude avant d'augmenter l'offset.
+
+***
+
+## Je n'arrive pas à régler le seuil de déclenchement du Picoscope à la valeur que je veux.
+Le seuil de déclenchement ne peut pas être fixé à une valeur en-dehors de l'intervalle de tensions de l'échelle du canal désiré.
+Par défaut, cette échelle est réglée sur 50 mV, veillez donc bien à l'augmenter si vous souhaitez régler un seuil plus élevé.
