@@ -4,7 +4,7 @@ Si on travaille avec 10 kohms et une tension d'alimentation de 5 V, le courant s
 
 ***
 
-## Pour une tension redressée et lissée, pour le temps de charge est-il beaucoup plus long que le temps de charge ?
+## Pour une tension redressée et lissée, pourquoi le temps de décharge est-il beaucoup plus long que le temps de charge ?
 
 ![Redresseur-filtre-probleme-tau](https://raw.githubusercontent.com/wiki/BEAMS-EE/ELECH301/Redresseur-filtre-probleme-tau.png)
 
