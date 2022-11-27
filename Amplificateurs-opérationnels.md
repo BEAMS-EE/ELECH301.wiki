@@ -47,8 +47,8 @@ Pour un montage inverseur, on trouve `Zin = R1` et pour un montage non-inverseur
 Étant donné un produit gain-bande-passante `GBP` et une bande passante `BP`, le gain maximum sera `GBP/BP = g`.
 
 2. Déterminer le **nombre d'étages** nécessaires.
-Puisqu'on multiplie les gains des étages successifs, `n` étages ayant un gain `g` donneront un gain total `G = g^n`.
-On peut dès lors retrouver ce nombre d'étage ainsi : `n = log_g(G)`, qu'on arrondira à l'entier supérieur.
+Puisqu'on multiplie les gains des étages successifs, `n` étages ayant un gain `g` donneront un gain total $G = g^n$.
+On peut dès lors retrouver ce nombre d'étage ainsi : $n = log_g{G}$, qu'on arrondira à l'entier supérieur.
 
 ***
 
