@@ -32,6 +32,6 @@ En utilisant un générateur avec une résistance de sortie plus faible (par exe
 
 ## Pourquoi y a-t-il de si gros écarts entre mesure et théorie pour l'amplitude de l'oscillation résiduelle après redressement et lissage ?
 
-Il ne faut pas oublier que l'expression simplifiée de `\Delta V = -V_m \Delta t/RC` est une approximation du premier ordre valable pour un intervalle de temps bien plus faible que la constante de temps du circuit.
+Il ne faut pas oublier que l'expression simplifiée de $\Delta V = -V_m \Delta t/RC$ est une approximation du premier ordre valable pour un intervalle de temps bien plus faible que la constante de temps du circuit.
 
-Si le `\Delta t` considéré approche la constante de temps `\tau`, cette approximation n'est plus valable. On obtiendrait des résultats plus exacts en reprenant l'expression normale de la décharge d'un circuit `RC` : `V(t) = V_m e^(t/\tau)`.
+Si le $\Delta t$ considéré approche la constante de temps $\tau$, cette approximation n'est plus valable. On obtiendrait des résultats plus exacts en reprenant l'expression normale de la décharge d'un circuit `RC` : $V(t) = V_m e^{t/\tau}$.
