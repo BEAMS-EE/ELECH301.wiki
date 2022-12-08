@@ -54,3 +54,9 @@ Remarquez le `+(-A)` au lieu de simplement `-A`.
 ## Je n'arrive pas à régler le seuil de déclenchement du Picoscope à la valeur que je veux.
 Le seuil de déclenchement ne peut pas être fixé à une valeur en-dehors de l'intervalle de tensions de l'échelle du canal désiré.
 Par défaut, cette échelle est réglée sur 50 mV, veillez donc bien à l'augmenter si vous souhaitez régler un seuil plus élevé.
+
+***
+
+## Mon signal est bruité / J'ai des « pics » dans mon signal
+1. Si le signal est à faible amplitude (<50mV), le Picoscope a du mal à le générer/lire précisément.
+2. L'alimentation de +5V provenant de l'USB est bruitée. Vous pouvez ajouter un condensateur (10 µF par exemple) entre le 5V et la masse.
